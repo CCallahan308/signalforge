@@ -113,3 +113,6 @@ session_logs/
 .cursorrules
 .aider*
 .github/copilot-instructions.md
+
+# CodeGraph local index (rebuilt per machine with `codegraph init`)
+.codegraph/
